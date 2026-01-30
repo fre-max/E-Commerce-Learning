@@ -1,0 +1,171 @@
+.next/types/validator.ts(242,39): error TS2306: File 'C:/Dev/Faso Bara/FasoBaraa/app/api/Auth/[me]/route.ts' is not a module.
+.next/types/validator.ts(279,31): error TS2559: Type 'typeof import("C:/Dev/Faso Bara/FasoBaraa/app/api/Email/Fusion/route")' has no properties in common with type 'RouteHandlerConfig<"/api/Email/Fusion">'.
+app/Candidat/Lettre_Motivation/[id]/_Component/Drawer.tsx(25,13): error TS2339: Property 'selectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Lettre_Motivation/[id]/_Component/Header.tsx(6,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/_Component/TempleteCarrousel.tsx(84,13): error TS2339: Property 'setSelectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Lettre_Motivation/[id]/Form/fieldLockHelpers.ts(1,10): error TS2305: Module '"@/lib/zustand/CV/CVPr\u00E9ConfigStore"' has no exported member 'PreConfigTab'.
+app/Candidat/Lettre_Motivation/[id]/Form/fieldLockHelpers.ts(14,43): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/fieldLockHelpers.ts(19,43): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(1,10): error TS2305: Module '"@/lib/zustand/CV/CVPr\u00E9ConfigStore"' has no exported member 'PreConfigField'.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(6,10): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Etude_Info'.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(6,22): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'experiences'.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(6,35): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Formation_Info'.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(6,51): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Projets_Info'.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(13,27): error TS7006: Parameter 'etude' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(51,32): error TS7006: Parameter 'exp' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(89,31): error TS7006: Parameter 'formation' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/formFieldsInitializers.ts(161,28): error TS7006: Parameter 'projet' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Letter_Content.tsx(11,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/Form/Letter_Content.tsx(36,41): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Letter_Content.tsx(46,37): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Lock_Unlock.tsx(8,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/Form/Lock_Unlock.tsx(113,28): error TS7006: Parameter 't' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Lock_Unlock.tsx(114,44): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Personal_Info.tsx(13,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/Form/Personal_Info.tsx(64,41): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Personal_Info.tsx(74,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Recipient_Info.tsx(10,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/Form/Recipient_Info.tsx(35,44): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/Form/Recipient_Info.tsx(45,37): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Lettre_Motivation/[id]/page.tsx(6,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Lettre_Motivation/[id]/page.tsx(36,29): error TS2339: Property 'setSelectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Lettre_Motivation/[id]/page.tsx(44,46): error TS2306: File 'C:/Dev/Faso Bara/FasoBaraa/Template Store/Lettre_Template/Lettre_1.tsx' is not a module.
+app/Candidat/Lettre_Motivation/[id]/page.tsx(130,15): error TS2322: Type 'RefObject<HTMLDivElement | null>' is not assignable to type 'RefObject<HTMLDivElement>'.
+  Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
+    Type 'null' is not assignable to type 'HTMLDivElement'.
+app/Candidat/Lettre_Motivation/_Lettre/TemplatePreviewModal.tsx(61,43): error TS2339: Property 'category' does not exist on type 'LetterTemplate'.
+app/Candidat/Mon_CV/[id]/Form/Centre_Interet.tsx(6,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Centre_Interet.tsx(70,39): error TS7006: Parameter 'tag' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Etude_info.tsx(16,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Etude_info.tsx(108,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Etude_info.tsx(124,31): error TS2339: Property 'unsubscribe' does not exist on type 'never'.
+app/Candidat/Mon_CV/[id]/Form/Experience_Info.tsx(16,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Experience_Info.tsx(111,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Experience_Info.tsx(127,31): error TS2339: Property 'unsubscribe' does not exist on type 'never'.
+app/Candidat/Mon_CV/[id]/Form/Formation_Info.tsx(16,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Formation_Info.tsx(111,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Formation_Info.tsx(127,31): error TS2339: Property 'unsubscribe' does not exist on type 'never'.
+app/Candidat/Mon_CV/[id]/Form/Langue.tsx(6,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Langue.tsx(78,39): error TS7006: Parameter 'tag' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Langue.tsx(116,31): error TS7006: Parameter 'item' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Langue.tsx(141,22): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Langue.tsx(193,20): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(14,8): error TS1192: Module '"C:/Dev/Faso Bara/FasoBaraa/lib/zustand/ProfileStore"' has no default export.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(175,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(192,31): error TS2339: Property 'unsubscribe' does not exist on type 'never'.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(221,34): error TS2345: Argument of type '{ photoProfil: { value: string; }; prenom?: { value: string; style?: StyleConfig | undefined; } | undefined; nom?: { value: string; style?: StyleConfig | undefined; } | undefined; ... 7 more ...; signature?: { ...; } | undefined; } | { ...; }' is not assignable to parameter of type 'Personal_Info_Type & Personal_Info'.
+  Type '{ photoProfil: { value: string; }; prenom?: { value: string; style?: StyleConfig; }; nom?: { value: string; style?: StyleConfig; }; ... 7 more ...; signature?: { value: string; style?: StyleConfig; }; }' is not assignable to type 'Personal_Info_Type & Personal_Info'.
+    Property 'data' is missing in type '{ photoProfil: { value: string; }; prenom?: { value: string; style?: StyleConfig; }; nom?: { value: string; style?: StyleConfig; }; ... 7 more ...; signature?: { value: string; style?: StyleConfig; }; }' but required in type 'Personal_Info'.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(257,49): error TS2322: Type '{ className: string; ChangeImg: (file: File) => void; }' is not assignable to type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+  Property 'ChangeImg' does not exist on type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+app/Candidat/Mon_CV/[id]/Form/Personal_Info.tsx(428,47): error TS2322: Type '{ className: string; ChangeImg: (file: File) => void; }' is not assignable to type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+  Property 'ChangeImg' does not exist on type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+app/Candidat/Mon_CV/[id]/Form/Projets.tsx(15,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Projets.tsx(110,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Projets.tsx(126,31): error TS2339: Property 'unsubscribe' does not exist on type 'never'.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(6,10): error TS2305: Module '"@/lib/zustand/ProfileStore"' has no exported member 'useProfil_slice'.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(76,47): error TS7006: Parameter 'skill' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(113,13): error TS7006: Parameter 'prev' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(113,31): error TS7006: Parameter 'item' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(135,22): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/Form/Skills.tsx(187,20): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_CV/[id]/page.tsx(238,15): error TS2322: Type 'RefObject<HTMLDivElement | null>' is not assignable to type 'RefObject<HTMLDivElement>'.
+  Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
+    Type 'null' is not assignable to type 'HTMLDivElement'.
+app/Candidat/Mon_CV/_Mon_CV/HandleSignature.tsx(47,84): error TS2339: Property 'CVName' does not exist on type 'number'.
+app/Candidat/Mon_Email/[id]/_Component/Drawer.tsx(25,13): error TS2339: Property 'selectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Mon_Email/[id]/_Component/EmailSignatureModal.tsx(20,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/_Component/Header.tsx(6,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/_Component/TempleteCarrousel.tsx(84,13): error TS2339: Property 'setSelectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Mon_Email/[id]/EmailPageClient.tsx(24,31): error TS2339: Property 'setSelectedTemplate' does not exist on type 'ApplicationState'.
+app/Candidat/Mon_Email/[id]/EmailPageClient.tsx(44,21): error TS2322: Type 'RefObject<HTMLDivElement | null>' is not assignable to type 'RefObject<HTMLDivElement>'.
+  Type 'HTMLDivElement | null' is not assignable to type 'HTMLDivElement'.
+    Type 'null' is not assignable to type 'HTMLDivElement'.
+app/Candidat/Mon_Email/[id]/Form/fieldLockHelpers.ts(1,10): error TS2305: Module '"@/lib/zustand/CV/CVPr\u00E9ConfigStore"' has no exported member 'PreConfigTab'.
+app/Candidat/Mon_Email/[id]/Form/fieldLockHelpers.ts(14,43): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/fieldLockHelpers.ts(19,43): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(1,10): error TS2305: Module '"@/lib/zustand/CV/CVPr\u00E9ConfigStore"' has no exported member 'PreConfigField'.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(6,10): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Etude_Info'.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(6,22): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'experiences'.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(6,35): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Formation_Info'.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(6,51): error TS2305: Module '"@/lib/zustand/CV/CVBuildStore"' has no exported member 'Projets_Info'.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(13,27): error TS7006: Parameter 'etude' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(51,32): error TS7006: Parameter 'exp' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(89,31): error TS7006: Parameter 'formation' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/formFieldsInitializers.ts(161,28): error TS7006: Parameter 'projet' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Letter_Content.tsx(11,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/Form/Letter_Content.tsx(36,41): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Letter_Content.tsx(46,37): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Lock_Unlock.tsx(8,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/Form/Lock_Unlock.tsx(113,28): error TS7006: Parameter 't' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Lock_Unlock.tsx(114,44): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Personal_Info.tsx(13,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/Form/Personal_Info.tsx(64,41): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Personal_Info.tsx(74,33): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Recipient_Info.tsx(10,27): error TS2307: Cannot find module '@/lib/zustand/Store' or its corresponding type declarations.
+app/Candidat/Mon_Email/[id]/Form/Recipient_Info.tsx(35,44): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Candidat/Mon_Email/[id]/Form/Recipient_Info.tsx(45,37): error TS7006: Parameter 'values' implicitly has an 'any' type.
+app/Candidat/Mon_Email/Creation/_Creation/Email_Frame.tsx(9,11): error TS2739: Type '{}' is missing the following properties from type 'MailProps': sender, recipient, content
+app/Candidat/Mon_Email/Creation/_Creation/Email_Frame.tsx(25,8): error TS2739: Type '{}' is missing the following properties from type 'MailProps': sender, recipient, content
+app/Candidat/Mon_Profile/_Modals/Etude_info.tsx(20,46): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_Modals/Formation_Info.tsx(20,54): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_Modals/Projets.tsx(22,50): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_Modals/Signature_Modal.tsx(26,56): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(37,49): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(47,8): error TS7006: Parameter 'experience' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(103,30): error TS7006: Parameter 'exp' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(103,35): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(158,44): error TS7006: Parameter 'skill' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Experience.tsx(158,51): error TS7006: Parameter 'idx' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Hero.tsx(64,22): error TS2322: Type '{ ChangeImg: (e: any) => void; }' is not assignable to type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+  Property 'ChangeImg' does not exist on type 'IntrinsicAttributes & { onUrlChange?: ((url: string) => void) | undefined; initialUrl?: string | undefined; className?: string | undefined; }'.
+app/Candidat/Mon_Profile/_profile/Hero.tsx(64,34): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Interet.tsx(6,34): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Interet.tsx(64,35): error TS7006: Parameter 'item' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Langues.tsx(7,27): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Langues.tsx(70,28): error TS7006: Parameter 'lang' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Projet.tsx(7,50): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Projet.tsx(16,41): error TS7006: Parameter 'item' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Projet.tsx(66,28): error TS7006: Parameter 'project' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Projet.tsx(66,37): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/SignatureDisplay.tsx(7,35): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(9,55): error TS2304: Cannot find name 'useProfileStore'.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(64,32): error TS7006: Parameter 'skill' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(64,39): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(102,29): error TS7006: Parameter 'lang' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(102,35): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(142,28): error TS7006: Parameter 'skill' implicitly has an 'any' type.
+app/Candidat/Mon_Profile/_profile/Skills.tsx(142,35): error TS7006: Parameter 'index' implicitly has an 'any' type.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVCompeteStep/CVModal.tsx(88,25): error TS2304: Cannot find name 'PreConfigCVData'.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVCompeteStep/CVModal.tsx(89,50): error TS7006: Parameter 'f' implicitly has an 'any' type.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVCompeteStep/CVModal.tsx(134,41): error TS7006: Parameter 'variable' implicitly has an 'any' type.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVCompeteStep/CVModal.tsx(229,33): error TS2304: Cannot find name 'UserStore'.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVSelectStep/PreConfigCVDrawer.tsx(26,33): error TS2304: Cannot find name 'UserStore'.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/_Step1/_CVSelectStep/PreConfigCVDrawer.tsx(60,39): error TS7006: Parameter 'tab' implicitly has an 'any' type.
+app/Offres/[Job]/Email/[Post_by_Email]/_Email/Modal.tsx(33,16): error TS2339: Property 'changeInfo' does not exist on type 'Dossier_Store'.
+app/Offres/[Job]/Whatsapp/[Post_by_whatsapp]/page.tsx(1,34): error TS2307: Cannot find module '../[Post_by_Email]/_Email/DisplayCard' or its corresponding type declarations.
+components/Offre_Tab.tsx(25,6): error TS2741: Property 'show' is missing in type '{}' but required in type '{ show: boolean; setFormShow?: (() => void) | undefined; setCvShow?: (() => void) | undefined; }'.
+components/StyleEditorDropdown.tsx(72,53): error TS2820: Type '"icon-xs"' is not assignable to type '"icon" | "default" | "sm" | "lg" | "icon-sm" | "icon-lg" | null | undefined'. Did you mean '"icon-sm"'?
+components/StyleEditorDropdown.tsx(119,41): error TS2820: Type '"icon-xs"' is not assignable to type '"icon" | "default" | "sm" | "lg" | "icon-sm" | "icon-lg" | null | undefined'. Did you mean '"icon-sm"'?
+components/StyleEditorDropdown.tsx(127,41): error TS2820: Type '"icon-xs"' is not assignable to type '"icon" | "default" | "sm" | "lg" | "icon-sm" | "icon-lg" | null | undefined'. Did you mean '"icon-sm"'?
+components/StyleEditorDropdown.tsx(135,41): error TS2820: Type '"icon-xs"' is not assignable to type '"icon" | "default" | "sm" | "lg" | "icon-sm" | "icon-lg" | null | undefined'. Did you mean '"icon-sm"'?
+components/Upload_File.tsx(61,52): error TS2322: Type '(files: File[]) => Promise<void>' is not assignable to type '(files: File) => void'.
+  Types of parameters 'files' and 'files' are incompatible.
+    Type 'File' is missing the following properties from type 'File[]': length, pop, push, concat, and 34 more.
+hooks/useZustandHydrate.tsx(2,30): error TS2307: Cannot find module '@/stores/userStore' or its corresponding type declarations.
+hooks/useZustandHydrate.tsx(5,33): error TS7006: Parameter 's' implicitly has an 'any' type.
+hooks/useZustandHydrate.tsx(13,5): error TS2769: No overload matches this call.
+  Overload 1 of 3, '(options: DefinedInitialDataOptions<unknown, Error, unknown, string[]>, queryClient?: QueryClient | undefined): DefinedUseQueryResult<unknown, Error>', gave the following error.
+    Object literal may only specify known properties, and 'onSuccess' does not exist in type 'DefinedInitialDataOptions<unknown, Error, unknown, string[]>'.
+  Overload 2 of 3, '(options: UndefinedInitialDataOptions<any, Error, any, string[]>, queryClient?: QueryClient | undefined): UseQueryResult<any, Error>', gave the following error.
+    Object literal may only specify known properties, and 'onSuccess' does not exist in type 'UndefinedInitialDataOptions<any, Error, any, string[]>'.
+  Overload 3 of 3, '(options: UseQueryOptions<any, Error, any, string[]>, queryClient?: QueryClient | undefined): UseQueryResult<any, Error>', gave the following error.
+    Object literal may only specify known properties, and 'onSuccess' does not exist in type 'UseQueryOptions<any, Error, any, string[]>'.
+hooks/useZustandHydrate.tsx(13,17): error TS7006: Parameter 'data' implicitly has an 'any' type.
+lib/Pdf_Maker/Maker.ts(38,31): error TS2345: Argument of type '(err: Error) => never' is not assignable to parameter of type 'Handler<unknown>'.
+  Types of parameters 'err' and 'event' are incompatible.
+    Type 'unknown' is not assignable to type 'Error'.
+Template Store/Templete_Import.ts(64,30): error TS2306: File 'C:/Dev/Faso Bara/FasoBaraa/Template Store/Lettre_Template/Lettre_1.tsx' is not a module.
+Template Store/Templete_Import.ts(68,30): error TS2306: File 'C:/Dev/Faso Bara/FasoBaraa/Template Store/Lettre_Template/Lettre_2.tsx' is not a module.
+Template Store/Templete_Import.ts(72,30): error TS2306: File 'C:/Dev/Faso Bara/FasoBaraa/Template Store/Lettre_Template/Lettre_3.tsx' is not a module.
+Types/tokens.ts(4,63): error TS2307: Cannot find module '../config/tokenConfig' or its corresponding type declarations.

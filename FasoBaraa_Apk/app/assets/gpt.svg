@@ -1,0 +1,17 @@
+// app/assets/Tour_black.svg
+import * as React from "react";
+
+const Tour_black = (props: React.SVGProps<SVGSVGElement>) => (
+  <svg
+    viewBox="0 0 1084 993"
+    fill="currentColor"
+    xmlns="http://www.w3.org/2000/svg"
+    {...props}
+  >
+    {/* Exemple de forme simple, tu peux remplacer par ton SVG Figma nettoyé */}
+    <circle cx="542" cy="496" r="400" />
+    <rect x="442" y="396" width="200" height="200" />
+  </svg>
+);
+
+export default Tour_black;

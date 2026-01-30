@@ -1,0 +1,62 @@
+# Workflow Status - FasoBaraa
+
+generated: "2026-01-09T14:30:00Z"
+project: "FasoBaraa"
+project_type: "Software"
+selected_track: "bmad-method"
+field_type: "brownfield"
+workflow_path: "{project-root}/_bmad/bmm/workflows/workflow-status/paths/method-brownfield.yaml"
+
+workflow_status:
+  - phase: 0
+    name: "Documentation"
+    status: "required"
+    workflows:
+      - id: "document-project"
+        status: "completed"
+        agent: "analyst"
+        command: "/bmad:bmm:workflows:document-project"
+  - phase: 1
+    name: "Analysis (Optional)"
+    status: "optional"
+    workflows:
+      - id: "brainstorm-project"
+        status: "optional"
+      - id: "research"
+        status: "optional"
+      - id: "product-brief"
+        status: "optional"
+  - phase: 2
+    name: "Planning"
+    status: "required"
+    workflows:
+      - id: "prd"
+        status: "required"
+        agent: "pm"
+        command: "/bmad:bmm:workflows:create-prd"
+      - id: "create-ux-design"
+        status: "conditional"
+  - phase: 3
+    name: "Solutioning"
+    status: "required"
+    workflows:
+      - id: "create-architecture"
+        status: "required"
+        agent: "architect"
+        command: "/bmad:bmm:workflows:create-architecture"
+      - id: "create-epics-and-stories"
+        status: "required"
+        agent: "pm"
+        command: "/bmad:bmm:workflows:create-epics-and-stories"
+      - id: "test-design"
+        status: "optional"
+      - id: "implementation-readiness"
+        status: "required"
+  - phase: 4
+    name: "Implementation"
+    status: "required"
+    workflows:
+      - id: "sprint-planning"
+        status: "required"
+        agent: "sm"
+        command: "/bmad:bmm:workflows:sprint-planning"

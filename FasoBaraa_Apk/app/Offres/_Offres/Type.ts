@@ -1,0 +1,28 @@
+export type jobType = {
+    id?: number,
+    title?: string,
+    company?: string,
+    location?: string,
+    type?: string,
+    salary?: string,
+    logo?: string,
+    description?:
+    string,
+    skills?: string[],
+    published?: string,
+    applicants?: number,
+    deadline?: string,
+    experience?: string,
+    education?: string,
+    verified?: boolean,
+    urgent?: boolean,
+    sponsored?: boolean,
+    compatibility?: number,
+    remote?: string,
+    positions?: number,
+    country?: string,
+    visaSponsorship?: boolean,
+    secteur?: string
+    methode?: string,
+    Documents?: { DocName: string, SizeMax: string, Type: string, required: boolean }[],
+}

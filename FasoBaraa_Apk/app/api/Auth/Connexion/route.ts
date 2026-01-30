@@ -1,0 +1,78 @@
+import admin from "@/lib/Firebase/fire-admin";
+import { encrypt } from "@/lib/jose/Jose_function";
+import { NextResponse } from 'next/server';
+
+export async function POST(req: Request) {
+    const { idToken } = await req.json();
+
+    if (!idToken) {
+        return NextResponse.json(
+            { success: false, error: "Token manquant" },
+            { status: 400 }
+        );
+    }
+
+    try {
+        // Validation du token avec Firebase Admin
+        const decodedToken = await admin.auth().verifyIdToken(idToken);
+        const { uid, email } = decodedToken;
+
+        const token = await encrypt(
+            {
+                UserId: uid,
+                UserEmail: email,
+                // role: "paid", // ou "free"
+            },
+            "6h",
+            process.env.JWT_SECRET_KEY as string,
+        );
+
+        // Déterminer si on est en production
+        const isProduction = process.env.NODE_ENV === 'production' ||
+            process.env.Dev_DEPLOYD === 'Prod';
+
+        // Logs de débogage pour identifier les problèmes de cookie
+        console.log('🍪 [CONNEXION] Configuration cookie:', {
+            isProduction,
+            NODE_ENV: process.env.NODE_ENV,
+            Dev_DEPLOYD: process.env.Dev_DEPLOYD,
+            secure: isProduction,
+            sameSite: isProduction ? 'none' : 'lax',
+            domain: process.env.COOKIE_DOMAIN || 'auto'
+        });
+
+        const res = NextResponse.json(
+            // success: true, message: "Compte créé avec sucess !!"
+            { success: true },
+            { status: 201 });
+
+        res.cookies.set({
+            name: "Auth",
+            value: token,
+            httpOnly: true,
+            // Toujours secure en production (HTTPS requis)
+            secure: isProduction,
+            // sameSite 'none' en prod pour OAuth, 'lax' en dev
+            sameSite: isProduction ? 'none' : 'lax',
+            path: "/",
+            // Domaine optionnel pour sous-domaines
+            ...(isProduction && process.env.COOKIE_DOMAIN && {
+                domain: process.env.COOKIE_DOMAIN
+            }),
+            maxAge: 60 * 60 * 6  // 6 heures
+        });
+
+        console.log('✅ [CONNEXION] Cookie "Auth" créé avec succès');
+
+        return res;
+
+    } catch (err: any) {
+        console.error("Erreur de vérification du token:", err);
+        return NextResponse.json(
+            { success: false, error: "Token invalide ou expiré" },
+            { status: 401 }
+        )
+    };
+}
+
+

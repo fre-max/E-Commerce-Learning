@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">faso_bara</string>
+    <string name="title_activity_main">faso_bara</string>
+    <string name="package_name">com.fasobara.app</string>
+    <string name="custom_url_scheme">com.fasobara.app</string>
+</resources>

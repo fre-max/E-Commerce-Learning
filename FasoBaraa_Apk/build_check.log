@@ -1,0 +1,84 @@
+
+> faso_bara@0.1.0 build
+> next build --turbopack
+
+   Γû▓ Next.js 15.5.3 (Turbopack)
+   - Environments: .env
+   - Experiments (use with caution):
+     ┬╖ serverActions
+
+   Creating an optimized production build ...
+ Γ£ô Finished writing to disk in 462ms
+ Γ£ô Compiled successfully in 69s
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/38) ...
+   Generating static pages (9/38) 
+Warning: Please use the `legacy` build in Node.js environments.
+   Generating static pages (18/38) 
+   Generating static pages (28/38) 
+ Γ£ô Generating static pages (38/38)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                       Size  First Load JS
+Γöî ╞Æ /                                          16.6 kB         392 kB
+Γö£ ╞Æ /_not-found                                    0 B         376 kB
+Γö£ ╞Æ /api/ai/generate-text                          0 B            0 B
+Γö£ ╞Æ /api/Auth/Connexion                            0 B            0 B
+Γö£ ╞Æ /api/Auth/Deconnection                         0 B            0 B
+Γö£ ╞Æ /api/Auth/Inscription                          0 B            0 B
+Γö£ ╞Æ /api/Cron/SyncSessions                         0 B            0 B
+Γö£ ╞Æ /api/Document                                  0 B            0 B
+Γö£ ╞Æ /api/Job                                       0 B            0 B
+Γö£ ╞Æ /api/logs                                      0 B            0 B
+Γö£ ╞Æ /api/pdf/creation                              0 B            0 B
+Γö£ ╞Æ /api/pdf/fusion                                0 B            0 B
+Γö£ ╞Æ /api/Redis/GetJobs                             0 B            0 B
+Γö£ ╞Æ /api/Redis/GetSession                          0 B            0 B
+Γö£ ╞Æ /api/Redis/PostSession                         0 B            0 B
+Γö£ ╞Æ /api/Sync/FromFirestore                        0 B            0 B
+Γö£ ╞Æ /api/Sync/SaveStore                            0 B            0 B
+Γö£ ╞Æ /api/Sync/SaveToFirestore                      0 B            0 B
+Γö£ ╞Æ /api/tokens/add                                0 B            0 B
+Γö£ ╞Æ /api/tokens/balance                            0 B            0 B
+Γö£ ╞Æ /api/tokens/consume                            0 B            0 B
+Γö£ ╞Æ /api/tokens/history                            0 B            0 B
+Γö£ ╞Æ /Candidat/Dashboard                            0 B         378 kB
+Γö£ ╞Æ /Candidat/Lettre_Motivation                12.5 kB         390 kB
+Γö£ ╞Æ /Candidat/Lettre_Motivation/[id]           25.3 kB         414 kB
+Γö£ ╞Æ /Candidat/Mes_Documents                     260 kB         741 kB
+Γö£ ╞Æ /Candidat/Mon_CV                           38.4 kB         416 kB
+Γö£ ╞Æ /Candidat/Mon_CV/[id]                      67.6 kB         482 kB
+Γö£ ╞Æ /Candidat/Mon_Email                        15.8 kB         394 kB
+Γö£ ╞Æ /Candidat/Mon_Email/[id]                    149 kB         537 kB
+Γö£ ╞Æ /Candidat/Mon_Email/Creation               3.59 kB         382 kB
+Γö£ ╞Æ /Candidat/Mon_Profile                      18.6 kB         404 kB
+Γö£ ╞Æ /Candidat/Parrainage                       2.41 kB         380 kB
+Γö£ ╞Æ /Candidat/Tokens/History                   10.1 kB         388 kB
+Γö£ ╞Æ /Candidat/Tokens/Purchase                  7.14 kB         385 kB
+Γö£ ╞Æ /Connexion                                 2.79 kB         447 kB
+Γö£ ╞Æ /Inscription                               3.03 kB         447 kB
+Γö£ ╞Æ /Offres                                    44.9 kB         477 kB
+Γö£ ╞Æ /Offres/[Job]                              10.2 kB         386 kB
+Γö£ ╞Æ /Offres/[Job]/Email/[Post_by_Email]         545 kB         1.1 MB
+Γöö ╞Æ /Offres/[Job]/Whatsapp/[Post_by_whatsapp]  1.25 kB         377 kB
++ First Load JS shared by all                   417 kB
+  Γö£ chunks/05e0bc570722d47e.js                 55.6 kB
+  Γö£ chunks/147a1298f7c5f08a.js                 10.3 kB
+  Γö£ chunks/3202cdbcff11b648.js                 22.6 kB
+  Γö£ chunks/63e2e1bafbf30127.js                 36.2 kB
+  Γö£ chunks/724c0337ad4c8b7f.js                   13 kB
+  Γö£ chunks/87365ebbc5e59838.js                 32.3 kB
+  Γö£ chunks/93c33fd26ebf562b.js                 42.5 kB
+  Γöö chunks/95d91c50e2c6b6a3.js                 59.2 kB
+  Γö£ chunks/dccff22ccadeaf3a.js                 15.5 kB
+  Γö£ chunks/efd46c7e35ff30e0.js                 17.3 kB
+  Γö£ chunks/0d3e24951351b265.css                40.9 kB
+  Γöö other shared chunks (total)                71.8 kB
+
+
+╞Æ Middleware                                   43.8 kB
+
+╞Æ  (Dynamic)  server-rendered on demand
+
